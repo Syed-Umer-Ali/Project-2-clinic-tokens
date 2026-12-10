@@ -1,8 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="utf-8"><title>Clinic Tokens</title></head>
+<head><meta charset="utf-8"><title>Clinic Tokens</title>
+<style>
+  body{font:16px Arial,sans-serif;max-width:600px;margin:24px auto;padding:0 14px}
+  .row{margin:10px 0}
+  label{display:block;margin-bottom:4px}
+  .msg{margin:10px 0;padding:8px;border-radius:4px}
+  .ok{background:#dff3e6;color:#1b5e20}
+  .err{background:#fbe0dc;color:#b71c1c}
+  table{width:100%;border-collapse:collapse;margin-top:12px}
+  th,td{border:1px solid #ccc;padding:6px;text-align:left}
+  th{background:#eee}
+  button{cursor:pointer}
+</style>
+</head>
 <body>
   <h1>Clinic Tokens</h1>
-  <p>Not built yet. Write the specs first.</p>
+
+  <div class="row">
+    <label>Book a token</label>
+    <input type="text" id="bookName" placeholder="Name">
+    <input type="text" id="bookPhone" placeholder="Phone">
+    <button id="btnBook">Book</button>
+  </div>
+
+  <div class="row">
+    <label>Cancel token</label>
+    <input type="text" id="cancelToken" placeholder="Token number">
+    <button id="btnCancel">Cancel</button>
+  </div>
+
+  <div class="row">
+    <button id="btnCallNext">Call Next</button>
+  </div>
+
+  <div id="msg" class="msg"></div>
+
+  <table>
+    <thead><tr><th>Token</th><th>Name</th><th>Phone</th><th>Status</th></tr></thead>
+    <tbody id="tokenList"></tbody>
+  </table>
+
+  <script src="logic.js"></script>
+  <script src="ui.js"></script>
 </body>
 </html>
