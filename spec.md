@@ -8,6 +8,7 @@ Stop patients crowding the desk and arguing about their turn by giving each pati
 - Cancel a token
 - Call the next patient
 - Show all tokens with their status: waiting, called or cancelled
+- Print a token ticket (token number, name, phone) after booking
 
 ## Rules
 - R1: A booking needs a name and a phone number. Tokens start at 1 and go up by 1.
@@ -25,6 +26,7 @@ Stop patients crowding the desk and arguing about their turn by giving each pati
 - Cancelling a called or cancelled token → refused (R4, R6)
 - Calling next when nobody is waiting → clear message, nothing changes (R5, R6)
 - Booking after a cancelled token → never reuses the cancelled number (R4)
+- Print ticket only for tokens that exist (R6)
 
 ## Not included
 - Login
@@ -34,3 +36,4 @@ Stop patients crowding the desk and arguing about their turn by giving each pati
 
 ## Change log
 - Version 1: first version
+- Version 2: print token ticket

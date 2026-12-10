@@ -7,3 +7,4 @@
 - [x] Task 5 (R5): Call next picks the lowest waiting token and marks it called. Check: callNext returns the lowest waiting token (T7).
 - [x] Task 6 (R6): Return clear error message when refused or nobody waiting; nothing changes. Check: callNext with nobody waiting gives clear message (T8).
 - [x] Task 7 (R7): Persist data to localStorage and reload on refresh. Check: tokens survive a page refresh.
+- [x] Task 8: Print token ticket. Check: print button opens print dialog with token number, name, phone for a booked token.

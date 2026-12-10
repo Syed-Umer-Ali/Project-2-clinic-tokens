@@ -12,6 +12,15 @@
   th,td{border:1px solid #ccc;padding:6px;text-align:left}
   th{background:#eee}
   button{cursor:pointer}
+  .ticket{display:none;border:2px solid #333;padding:20px;max-width:300px;margin:20px auto;text-align:center;font-family:Arial,sans-serif}
+  .ticket h2{margin-top:0}
+  .ticket .big{font-size:32px;font-weight:bold;margin:10px 0}
+  @media print{
+    body *{visibility:hidden}
+    .ticket,.ticket *{visibility:visible}
+    .ticket{position:absolute;left:0;top:0;width:100%;border:none;padding:0}
+    body{margin:0}
+  }
 </style>
 </head>
 <body>
@@ -37,7 +46,7 @@
   <div id="msg" class="msg"></div>
 
   <table>
-    <thead><tr><th>Token</th><th>Name</th><th>Phone</th><th>Status</th></tr></thead>
+    <thead><tr><th>Token</th><th>Name</th><th>Phone</th><th>Status</th><th>Print</th></tr></thead>
     <tbody id="tokenList"></tbody>
   </table>
 
