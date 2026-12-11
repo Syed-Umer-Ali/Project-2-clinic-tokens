@@ -3,5 +3,7 @@
   "builds": [
     { "src": "*.html", "use": "@vercel/static" }
   ],
-  "framework": "static"
+  "routes": [
+    { "src": "/(.*)", "dest": "/index.html" }
+  ]
 }
